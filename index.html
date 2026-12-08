@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Led Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="about.html">Acerca del Dessarrollador</a>
+            <a href="contact.html">Contacto</a>
+        </nav>
+    </header>
+    <h1>Led Lab </h1>
+    <input type="range" min="100" max="1000" value="300" class="slider" id="resistorRange">
+    <p class="etiqueta-rango">100 Ω</p>
+    <p class="etiqueta-rango2">1k Ω</p>
+    <hr>
+    <div class="led">
+        <span class="palito"></span>
+        <span class="palito"></span>
+    </div>
+    <section>
+        <div class="burbuja">
+            Los LED son dispositivos electrónicos que emiten luz cuando se aplica una corriente eléctrica. Su funcionamiento se basa en el fenómeno de electroluminiscencia, donde los electrones y huecos en el semiconductor se recombinan y liberan energía en forma de fotones.
+        </div>
+        <img src="https://i.pinimg.com/originals/d3/57/f2/d357f2c46b1172f856ef63d8143d836b.png" width="300" height="300" alt="Diagrama de un LED">
+    </section>
+    <section class="controles">
+        <button id="encender">Encender</button>
+        <button id="apagar">Apagar</button>
+    </section>
+    <section class="resistor">
+        <p>Resistencia: <span id="resistorValue">300</span> Ω</p>
+    </section>
+    <section>
+        <h2>Características</h2>
+        <ul>
+            <li>Los LED son eficientes en términos de consumo de energía.</li>
+            <li>Tienen una vida útil más larga que las bombillas incandescentes.</li>
+            <li>Emiten luz en diferentes colores según el material semiconductor utilizado.</li>
+            <li>Se utilizan en una amplia variedad de aplicaciones, desde iluminación hasta pantallas electrónicas.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Escribe tu opinión</h2>
+        <form>
+            <textarea placeholder="Comparte tu experiencia con los LED..."></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <section>
+        <h2>Donde se puede comprar un LED</h2>
+            <p>Los LED se pueden adquirir en tiendas de electrónica, ferreterías y en línea a través de plataformas de comercio electrónico. Es importante asegurarse de comprar LED de buena calidad y adecuados para la aplicación deseada.</p>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
