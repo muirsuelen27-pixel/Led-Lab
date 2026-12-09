@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,14 +10,21 @@
     <header>
         <nav>
             <a href="index.html">Inicio</a>
-            <a href="index2.html">Acerca del Dessarrollador</a>
-            <a href="contact.html">Contacto</a>
+            <a href="index2.html">Acerca del desarrollador</a>
         </nav>
     </header>
     <h1>Led Lab </h1>
-    <input type="range" min="100" max="1000" value="300" class="slider" id="resistorRange">
-    <p class="etiqueta-rango">100 Ω</p>
-    <p class="etiqueta-rango2">1k Ω</p>
+    <div class="resistor-control">
+        <label class="resistor-label" for="resistorRange">Resistencia</label>
+        <div class="resistor-input-row">
+            <input type="range" min="100" max="1000" value="300" class="slider" id="resistorRange">
+            <output class="resistor-value" id="resistorValue" for="resistorRange" aria-live="polite">300 Ω</output>
+        </div>
+        <div class="resistor-endpoints">
+            <span class="etiqueta-rango">100 Ω</span>
+            <span class="etiqueta-rango2">1k Ω</span>
+        </div>
+    </div>
     <hr>
     <div class="led">
         <span class="palito"></span>
@@ -25,16 +32,13 @@
     </div>
     <section>
         <div class="burbuja">
-            Los LED son dispositivos electrónicos que emiten luz cuando se aplica una corriente eléctrica. Su funcionamiento se basa en el fenómeno de electroluminiscencia, donde los electrones y huecos en el semiconductor se recombinan y liberan energía en forma de fotones.
+            <p>Los LED son dispositivos electrónicos que emiten luz cuando se aplica una corriente eléctrica. Su funcionamiento se basa en el fenómeno de electroluminiscencia, donde los electrones y huecos en el semiconductor se recombinan y liberan energía en forma de fotones.</p>
+            <p class="explicacion-electrica">Con la misma alimentación, más resistencia deja pasar menos corriente y el LED brilla menos.</p>
         </div>
-        <img src="https://i.pinimg.com/originals/d3/57/f2/d357f2c46b1172f856ef63d8143d836b.png" width="300" height="300" alt="Diagrama de un LED">
     </section>
     <section class="controles">
         <button id="encender">Encender</button>
         <button id="apagar">Apagar</button>
-    </section>
-    <section class="resistor">
-        <p>Resistencia: <span id="resistorValue">300</span> Ω</p>
     </section>
     <section>
         <h2>Características</h2>
